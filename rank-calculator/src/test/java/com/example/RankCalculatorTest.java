@@ -29,6 +29,8 @@ public class RankCalculatorTest {
         assertEquals(expectedRR, calculator.calculateRR(result, score));
     }
 
+
+    
     @ParameterizedTest(name = "TC Báo Lỗi: Trận {0}, Điểm {1} -> Ném Exception")
     @CsvSource({
             // Các Test Case lỗi từ Bảng Quyết Định
